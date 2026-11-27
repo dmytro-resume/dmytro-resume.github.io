@@ -54,9 +54,9 @@
   background-size: cover;
 }
 
-#about {
+#my_journey {
   margin: 0;
-  font-size: 32px;
+  font-size: 82px;
   color: #1f1f1f;
   font-weight: 300;
 }
@@ -242,14 +242,20 @@ select {
   appearance: none;
   background-image: url("/imgs/arrow-down.svg");
   background-repeat: no-repeat;
-  background-position: right 0.7em top 50%, 0 0;
-  background-size: 24px auto, 100%;
+  background-position:
+    right 0.7em top 50%,
+    0 0;
+  background-size:
+    24px auto,
+    100%;
   cursor: pointer;
   transition: background-position 0.2s ease;
 }
 
 select:hover {
-  background-position: right 0.7em top 64%, 0 0;
+  background-position:
+    right 0.7em top 64%,
+    0 0;
 }
 
 select::-ms-expand {

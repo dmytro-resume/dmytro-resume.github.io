@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -16,14 +16,14 @@
     <link rel="stylesheet" href="/default.css" />
     <link rel="stylesheet" href="/tablet_resolution.css" />
     <link rel="stylesheet" href="/phone_resolution.css" />
-    <link rel="stylesheet" href="/sal.css" />
+    <link rel="stylesheet" href="/node_modules/sal.js/dist/sal.css" />
     <script src="/langArray.js"></script>
     <script src="/langScript.js"></script>
     <script src="/script_whatido.js"></script>
     <script src="/script_css.js"></script>
     <script src="/script_filter.js"></script>
     <script src="/scrolllink.js"></script>
-    <script src="./sal.js"></script>
+    <script src="./node_modules/sal.js/dist/sal.js"></script>
     <title>Site Resume</title>
   </head>
   <body>
@@ -93,8 +93,7 @@
         id="tittle_two"
         class="lang-text"
       >
-        My priority is to create a design that is not only beautiful but also
-        functional, contributing to the achievement of the client's goals.
+        <!-- Текст девіз -->
       </h2>
       <div class="block_cont_about_me">
         <h3
@@ -113,14 +112,7 @@
           data-sal-easing="ease-out"
           class="lang-text-about-me"
         >
-          Hello! My name is Dmytro, and I'm pleased to welcome you to my
-          website, where you can learn more about my activities and view my
-          portfolio. Ten years ago, I began my career in direct online sales.
-          This experience gradually led me to the world of web design and a deep
-          exploration of UX/UI. <br />
-          <br />Over this period, I have successfully worked both offline and
-          online, including freelancing and participating in the development of
-          several startups.
+          <!-- Текст про мене -->
         </p>
         <div
           data-sal="slide-up"
@@ -159,10 +151,10 @@
         class="block_cont_what_I_do"
       >
         <div class="btns_container">
-          <button>User Experience</button>
           <button>Product Design</button>
-          <button>Digital Design</button>
-          <button>Frontend Develop</button>
+          <button>UX Research</button>
+          <button>Frontend Development</button>
+          <button>Visual Design</button>
         </div>
         <p class="text_descript_my_skill"></p>
       </div>
@@ -224,7 +216,7 @@
         data-sal-easing="ease-out"
         class="text_index_two"
       >
-        Key skills
+        Tools & <br />Technologies
       </h3>
       <div
         data-sal="slide-up"
@@ -234,7 +226,7 @@
         class="skills_descript_cont"
         id="sk1"
       >
-        <h2 class="tittle_four">Sketch Figma</h2>
+        <h2 class="tittle_four">Figma Sketch</h2>
         <div class="icons_cont">
           <div
             id="icon_sketch"
@@ -274,15 +266,19 @@
         class="skills_descript_cont"
         id="sk3"
       >
-        <h2 class="tittle_four">ProCreate Nomad</h2>
+        <h2 class="tittle_four">Git GitHub<br />VS Code</h2>
         <div class="icons_cont">
           <div
-            id="icon_procreate"
-            style="background-image: url(/imgs/pro_create.svg)"
+            id="icon_git"
+            style="background-image: url(/imgs/Git_icon.svg.png)"
           ></div>
           <div
-            id="icon_nomad"
-            style="background-image: url(/imgs/nomad.svg)"
+            id="icon_github"
+            style="background-image: url(/imgs/github.svg.png)"
+          ></div>
+          <div
+            id="icon_vscode"
+            style="background-image: url(/imgs/Visual_Studio.svg.png)"
           ></div>
         </div>
       </div>
@@ -295,7 +291,7 @@
         class="skills_descript_cont"
         id="sk4"
       >
-        <h2 class="tittle_four">HTML5 CSS3</h2>
+        <h2 class="tittle_four">HTML5 <br />CSS3 SCSS</h2>
         <div class="icons_cont">
           <div
             id="icon_html"
@@ -312,10 +308,10 @@
         class="skills_descript_cont"
         id="sk5"
       >
-        <h2 class="tittle_four">Java Script</h2>
+        <h2 class="tittle_four">JavaScript TypeScript</h2>
         <div class="icons_cont">
           <div id="icon_js" style="background-image: url(/imgs/js.svg)"></div>
-          <h2>learning</h2>
+          <h2></h2>
         </div>
       </div>
       <p
@@ -326,11 +322,7 @@
         id="final_phrase"
         class="lang-mySkills"
       >
-        My key skills include working with Sketch, Figma, Photoshop, Illustrator
-        for design and prototyping, as well as Procreate and Nomad Sculpt for
-        digital painting and 3D sculpting. I have proficiency in HTML5 markup
-        languages and CSS3 styles for web page layout, and I am currently
-        studying JavaScript.
+        <!-- Текст skills -->
       </p>
     </div>
     <div id="section4" class="footer_block">

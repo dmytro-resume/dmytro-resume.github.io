@@ -50,8 +50,8 @@ const langArray = {
   },
 
   text: {
-    en: "My priority is to create a design that is not only beautiful but also functional, contributing to the achievement of the clients goals.",
-    ua: "Мій пріоритет — створювати дизайн, який буде не тільки красивим, але й функціональним, сприяючи досягненню цілей клієнта.",
+    en: "My priority is to build digital products that combine design, technology, and AI to deliver real business results.",
+    ua: "Мій пріоритет — створювати цифрові продукти, які поєднують дизайн, технології та штучний інтелект для досягнення реальних бізнес-результатів.",
   },
 
   "tittle-about-me": {
@@ -60,8 +60,8 @@ const langArray = {
   },
 
   "text-about-me": {
-    en: "Hello! My name is Dmytro, and I'm pleased to welcome you to my website, where you can learn more about my activities and view my portfolio. Ten years ago, I began my career in direct online sales. This experience gradually led me to the world of web design and a deep exploration of UX/UI. <br /> <br />Over this period, I have successfully worked both offline and online, including freelancing and participating in the development of several startups.",
-    ua: "Привіт! Мене звуть Дмитро, і я радий вітати вас на своєму сайті, де ви можете дізнатися більше про мою діяльність і переглянути портфоліо. Десять років тому я почав свою кар’єру в прямих онлайн-продажах. Цей досвід поступово привів мене до світу веб-дизайну та глибини дослідження UX/UI. <br /><br />За цей період я успішно працював як офлайн, так і онлайн, включаючи фріланс та участь у розробці декількох стартапів.",
+    en: "Hi! I'm Dmytro — a Product Designer and Frontend Developer. I've been working in digital products for over 10 years, helping companies create clear, modern, and effective interfaces.<br /><br />During this time, I've worked on commercial projects, startups, and freelance engagements, covering UX/UI design, web development, branding, and product optimization.",
+    ua: "Привіт! Я Дмитро — Product Designer та Frontend Developer. Уже понад 10 років працюю у сфері цифрових продуктів, допомагаючи компаніям створювати зрозумілі, сучасні та ефективні інтерфейси.<br /><br />За цей час я працював із комерційними проєктами, стартапами та фриланс-клієнтами, займаючись UX/UI дизайном, веброзробкою, брендингом і оптимізацією цифрових продуктів.",
   },
 
   "tittle-what-i-do": {
@@ -75,8 +75,8 @@ const langArray = {
   },
 
   mySkills: {
-    en: "My key skills include working with Sketch, Figma, Photoshop, Illustrator for design and prototyping, as well as Procreate and Nomad Sculpt for digital painting and 3D sculpting. I have proficiency in HTML5 markup languages and CSS3 styles for web page layout, and I am currently studying JavaScript.",
-    ua: "Я чудово володію софтом такими як: Figma, Sketch, Photoshop, Illustrator для дизайну та прототипування, а також Procreate та Nomad Sculpt для цифрової графіки і 3D скульптінгу. Я добре розумію мови HTML5, стилі CSS3 для макета веб-сторінки, та вивчаю JavaScript.",
+    en: "I use modern tools for designing, prototyping, and developing digital products. I work with Figma, Adobe Creative Suite, HTML, CSS, JavaScript, and Git, covering the full cycle from idea to implementation.",
+    ua: "Використовую сучасні інструменти для дизайну, прототипування та розробки цифрових продуктів. Працюю з Figma, Adobe Creative Suite, HTML, CSS, JavaScript і Git, забезпечуючи повний цикл — від ідеї до реалізації.",
   },
 
   footer: {
@@ -92,16 +92,16 @@ const langArray = {
   // Додаткові тексти для "What I Do"
   descriptions: {
     en: [
-      "My UX experience includes conducting user research, data analysis, and developing intuitive interfaces for digital products. In my work, I pay special attention to details, using a flexible approach based on Agile principles.",
-      "My marketing experience helps me understand business needs, while development skills allow me to implement workable and simple solutions in design. I am equally comfortable working on the global vision of the product and elaborating the finest details of the user experience.",
-      "Artistic skills allow me to create creative solutions for digital products, including banners, advertising materials, website designs, and space designs. To achieve this, I use modern tools and my accumulated knowledge.",
-      "My desire to deepen my knowledge in technology has prompted me to study web development, allowing me to enhance my design skills and gain a deeper understanding of the relationship between web design and its implementation.",
+      "I design digital products from the initial idea to the final interface, balancing business goals, user needs, and technical capabilities.",
+      "I analyze user behavior, identify pain points, and design intuitive interaction flows that improve the experience of using digital products.",
+      "I turn designs into fast, responsive, and accessible interfaces, ensuring pixel-perfect accuracy between the mockup and the final product.",
+      "I create modern visual identities, marketing materials, and digital interfaces that strengthen the brand and improve how the product is perceived.",
     ],
     ua: [
-      "Мій досвід у UX включає проведення користувацьких досліджень, аналіз даних та розробку інтуїтивних інтерфейсів для цифрових продуктів. У роботі я приділяю особливу увагу деталям, використовуючи гнучкий підхід, заснований на принципах Agile.",
-      "Мій досвід у маркетингу допомагає розуміти бізнес-потреби, а навички розробки дозволяють реалізувати в дизайні робочі та прості рішення. Я однаково комфортно почуваюся як у роботі над глобальним баченням продукту, так і в опрацюванні найдрібніших його деталей.",
-      "Художні навички дозволяють мені створювати креативні рішення для цифрових продуктів таких як: банери, рекламні матеріали, оформлення веб-сайтів та дизайн простору. Для цього я застосовую сучасні інструменти та свої напрацьовані знання.",
-      "Бажання поглибити свої знання в галузі технологій спонукало мене вивчати веб-розробку, що дозволяє мені покращувати свої навички в дизайні та глибше усвідомлювати взаємозв’язок між дизайном і його реалізацією.",
+      "Проєктую цифрові продукти від ідеї до фінального інтерфейсу, поєднуючи бізнес-цілі, потреби користувачів та технічні можливості.",
+      "Аналізую поведінку користувачів, визначаю проблеми та створюю інтуїтивні сценарії взаємодії, що покращують досвід використання цифрових продуктів.",
+      "Перетворюю дизайн у швидкі, адаптивні та доступні інтерфейси, забезпечуючи точну відповідність між макетом і готовим продуктом.",
+      "Створюю сучасну візуальну айдентику, рекламні матеріали та цифрові інтерфейси, що підсилюють бренд і покращують сприйняття продукту.",
     ],
   },
 
@@ -213,109 +213,74 @@ const langArray = {
   //translate about me page
 
   "my-biography-text": {
-    en: "My life is vibrant and diverse. My professional journey began in the field of MLM marketing. I worked with “cold” contacts, engaged in direct sales, and built a team of over 150 partners. Later, together with mentors, we established a business school to train new partners. This experience became a crucial step in developing my communication, organizational, and leadership skills.",
-    ua: "Моя професійна історія почалася у сфері МЛМ-маркетингу. Я працював із “холодними” контактами, займався прямими продажами та сформував команду з понад 150 партнерів. Згодом разом із наставниками ми організували бізнес-школу, де навчали нових партнерів. Цей досвід став для мене важливим кроком у розвитку навичок комунікації, організації .",
+    en: "My name is Dmytro Nagorny. I’m a designer with over 10 years of experience creating digital products, websites, mobile apps, branding, and graphic design.",
+    ua: "Мене звати Дмитро Нагорний. Я дизайнер із понад 10-річним досвідом у створенні цифрових продуктів, вебсайтів, мобільних застосунків, брендингу та графічного дизайну.",
   },
 
   "my-biography-text4": {
-    en: "During this time, I began delving into the world of web technologies: we created a lead generation service and transitioned to a more technical sphere of contextual advertising. But I did not stop there, as creativity had always been an important part of my life. Since childhood, I loved drawing, and I became increasingly captivated by the ideas of creating websites and applications. That is why I decided to move forward and seek opportunities to explore this field more deeply.",
-    ua: "У цей час я почав заглиблюватися у світ веб-технологій: ми створили сервіс для лідогенерації та перейшли до технічнішої сфери контекстної реклами. Але на цьому я не зупинився, адже творчість завжди була важливою частиною мого життя. З дитинства я любив малювати, і мене дедалі більше захоплювали ідеї створення вебсайтів та застосунків. Саме тому я вирішив рухатися далі та шукати можливості для вивчення цієї сфери глибше.",
+    en: "My career began in marketing and sales. That’s where I learned to understand people’s needs, build communication, and look at a product not only through a designer’s eyes but also from a business perspective. That experience eventually led me to web design, where I found work that combined analytical thinking with my love of creativity.",
+    ua: "Мій професійний шлях розпочався у сфері маркетингу та продажів. Саме там я навчився розуміти потреби людей, будувати комунікацію та дивитися на продукт не лише очима дизайнера, а й з точки зору бізнесу. Згодом цей досвід привів мене у вебдизайн, де я знайшов справу, яка поєднала аналітичне мислення та любов до творчості.",
   },
 
   "my-biography-text5": {
-    en: "Thus, I entered the school of design, where in nine months I successfully completed several online courses in web design and interface creation. After completing my studies, I immediately got a job at a small local web design studio. There, I gained my first professional experience and later transitioned to a larger company, hoping to further develop my skills.",
-    ua: "Таким чином, я вступив до школи дизайну, де за дев’ять місяців успішно пройшов кілька онлайн-курсів із вебдизайну та створення інтерфейсів. Після завершення навчання я одразу влаштувався у невелику локальну студію вебдизайну. Там я здобув свій перший професійний досвід, а згодом перейшов у більшу компанію, сподіваючись ще більше розвинути свої навички.",
+    en: "After finishing my studies, I worked in design studios, and later chose freelancing, which became my main focus. Over this time, I’ve delivered more than 100 projects for clients across different industries, from corporate websites and mobile apps to logos, brand identities, and marketing materials.",
+    ua: "Після навчання я працював у дизайн-студіях, а згодом обрав фриланс, який став основним напрямком моєї діяльності. За цей час я реалізував понад 100 проєктів для клієнтів із різних сфер: від корпоративних сайтів і мобільних застосунків до логотипів, айдентики та рекламних матеріалів.",
   },
 
   "my-biography-text6": {
-    en: "However, my expectations were not met. In the new company, the work was more focused on quantity than quality. My main activity involved creating advertising mobile screens for mobile operator services WAP Click. This became a turning point for me: I realized I was losing the most valuable thing — professional development.",
-    ua: "Однак мої очікування не виправдалися. У новій компанії робота була спрямована більше на кількість, ніж на якість. Моя основна діяльність полягала у створенні рекламних мобільних екранів для послуг мобільних операторів WAP Click. Це стало для мене переломним моментом: я зрозумів, що втрачаю найцінніше — професійний розвиток.",
+    en: "Working with startups holds a special place in my experience. I’ve taken part in creating digital products, Web3 solutions, and mobile apps, collaborating with teams of developers and marketers. One of the products I designed was successfully acquired by an Australian company.",
+    ua: "Окреме місце у моєму досвіді займає робота над стартапами. Я брав участь у створенні цифрових продуктів, Web3-рішень та мобільних застосунків, співпрацюючи з командами розробників і маркетологів. Один із продуктів, над дизайном якого я працював, був успішно придбаний австралійською компанією.",
   },
 
   "my-biography-text7": {
-    en: "Because of this, I decided to leave the company and switch to freelancing, which over time became my primary work. During my freelance period, I completed numerous projects, including for long-term clients with whom I continued to collaborate for an extended time. Freelancing gave me a sense of freedom: I could independently choose a convenient schedule and interesting projects.",
-    ua: "Через це я вирішив залишити компанію та перейти на фриланс, який з часом став моїм основним місцем роботи. За період роботи на фрилансі я виконав безліч проєктів, зокрема для постійних клієнтів, із якими згодом співпрацював тривалий час. Фриланс дав мені відчуття свободи: я міг самостійно обирати зручний графік і цікаві проєкти.",
+    en: "For me, design is more than just a beautiful interface. It’s a tool that helps solve business problems, improve the user experience, and create products that are a pleasure to use.",
+    ua: "Для мене дизайн — це не лише гарний інтерфейс. Це інструмент, який допомагає вирішувати бізнес-задачі, покращувати користувацький досвід і створювати продукти, якими приємно користуватися.",
   },
 
   "my-biography-text8": {
-    en: "However, freelancing also has its drawbacks. For example, one has to be not just a designer, but also a project search manager. Additionally, the lack of a team and collective interaction sometimes leads to a plateau effect, where development slows down. An unexpected bonus was that many acquaintances began to turn to me for web and graphic design services, which I also gladly engaged in.",
-    ua: "Втім, фриланс має і свої недоліки. Наприклад, доводиться бути не лише дизайнером, а й менеджером із пошуку проєктів. Крім того, відсутність команди та колективної взаємодії іноді призводить до так званого ефекту плато, коли розвиток сповільнюється. Неочікуваним бонусом стало те, що багато знайомих почали звертатися до мене за послугами веб- і графічного дизайну, чим я також із задоволенням займався.",
+    en: "In recent years, I’ve been actively expanding my skills in frontend development, studying JavaScript, modern web technologies, and artificial intelligence. This helps me better understand the development process, collaborate more effectively with teams, and create more thoughtful digital solutions.",
+    ua: "Останніми роками я активно розширюю свої компетенції у фронтенд-розробці, вивчаю JavaScript, сучасні вебтехнології та штучний інтелект. Це дозволяє мені краще розуміти процес розробки, ефективніше взаємодіяти з командами та створювати більш продумані цифрові рішення.",
   },
 
   "my-biography-text9": {
-    en: "I want to highlight a few projects that were important milestones in my development and brought success to my clients. One such project was developing the identity and brand for a semi-finished food production line. I completely created the corporate style for the brand, and the client was extremely satisfied. Two years later, he left a wonderful review, sharing the success of his business.",
-    ua: "Хочу виділити кілька проєктів, які стали для мене важливими етапами в розвитку та принесли успіх моїм клієнтам. Одним із таких був проєкт із розробки айдентики та бренду для виробництва лінії напівфабрикатів. Я повністю створив фірмовий стиль для бренду, і клієнт залишився надзвичайно задоволеним. Через два роки він залишив чудовий відгук, розповівши, про успіх його бізнесу.",
-  },
-
-  "my-biography-text10": {
-    en: "Another important project was developing a logo and brand book for an eco-friendly disposable tableware manufacturer. My presentation was showcased at a French environmental protection forum, which was a significant recognition for me.",
-    ua: "Іншим важливим проєктом була розробка логотипу та брендбуку для виробника одноразового екологічного посуду. Мою презентацію демонстрували на французькому форумі із захисту навколишнього середовища, що стало для мене неабияким визнанням.",
-  },
-
-  "my-biography-text11": {
-    en: "I also collaborated with a team of developers on several startups. In addition to web design, I created app designs and promotional materials. One of the applications I worked on received high recognition and was acquired by a major Australian company.",
-    ua: "Я також працював у команді розробників над кількома стартапами. Зокрема, крім вебдизайну, я створював дизайн застосунків та рекламні матеріали. Один із застосунків, над яким я працював, отримав високу оцінку і був придбаний австралійською компанією.",
-  },
-
-  "my-biography-text12": {
-    en: "I have experience in Web 3.0 technologies. I participated in creating an app in this field that became a successful startup. This project gave me not only valuable experience but also a wonderful reward.",
-    ua: "Маю досвід і у сфері веб 3.0 технологій. Я брав участь у створенні додатку в цій галузі, який став успішним стартапом. Цей проєкт дав мені не тільки цінний досвід, а й чудову нагороду.",
-  },
-
-  "my-biography-text13": {
-    en: "However, like for all Ukrainians, 2022 was a turning point for me. I lost close people and experienced the most difficult period of my life. Morally exhausted, I lost motivation and desire to do anything.",
-    ua: "Однак, як і для всіх українців, 2022 рік став для мене роковим. Я втратив близьких людей і пережив найважчий період у своєму житті. Морально виснажений, я втратив мотивацію і бажання щось робити.",
-  },
-
-  "my-biography-text14": {
-    en: "Only thanks to the support of my wife and some acquaintances did I begin to return to life. I realized that I cannot shut myself in and need to continue moving forward.",
-    ua: "Лише завдяки підтримці моєї дружини та деяких знайомих я почав повертатися до життя. Я зрозумів, що не можу замикатися в собі, і потрібно продовжувати рухатися вперед.",
-  },
-
-  "my-biography-text15": {
-    en: "During this time, I began studying frontend development and JavaScript. I started applying new knowledge to my previous projects, which helped me create a portfolio and my own resume website.",
-    ua: "У цей час я почав вивчати фронтенд-розробку та JavaScript. Нові знання я почав застосовувати у своїх попередніх проєктах, що допомогло мені створити портфоліо та власний сайт-резюме.",
-  },
-
-  "my-biography-text16": {
-    en: "I am also continuously growing: I study English and actively enhance my professional skills.",
-    ua: "Я також продовжую розвиватися: вивчаю англійську мову та активно вдосконалюю свої професійні навички.",
+    en: "Today, I continue to grow as a Product Designer, combining design, UX thinking, development knowledge, and marketing experience to create modern digital products.",
+    ua: "Сьогодні я продовжую розвиватися як Product Designer, поєднуючи дизайн, UX-мислення, знання розробки та маркетинговий досвід для створення сучасних цифрових продуктів.",
   },
 
   //
 
   "title-about": {
-    en: "Some facts about me",
-    ua: "Деякі факти про мене",
+    en: "A Little More About Me",
+    ua: "Трохи більше про мене",
   },
 
   "about-text-one": {
-    en: "I love working on complex tasks and always approach work with perfectionism.",
-    ua: "Я люблю працювати над складними завданнями і завжди підходжу до роботи з перфекціонізмом.",
+    en: "I love complex challenges, and I enjoy most the projects that require analysis, research, and finding unconventional solutions.",
+    ua: "Люблю складні задачі, де найбільше задоволення отримую від проєктів, коли потрібно аналізувати, досліджувати та знаходити нестандартні рішення.",
   },
 
   "about-text-two": {
-    en: "As a creative person, I have drawing skills in both graphics and watercolor, and have even drawn portraits to order.",
-    ua: "Мені комфортно працювати як над глобальним баченням продукту, так і зосереджуватися на дрібніших його деталях.",
+    en: "I'm equally comfortable working on the big-picture product concept and on refining the smallest details of the interface.",
+    ua: "Я однаково комфортно працюю як над загальною концепцією продукту, так і над опрацюванням найдрібніших деталей інтерфейсу.",
   },
 
   "about-text-three": {
-    en: "I always engage in self-education, regularly read professional literature, and also love science fiction and fantasy.",
-    ua: "Як творча людина, я володію навичками малювання як графікою, так і аквареллю, і навіть малював портрети на замовлення.",
+    en: "My art education and long-standing passion for drawing help me create visual solutions that combine aesthetics and functionality.",
+    ua: "Художня освіта та багаторічне захоплення малюванням допомагають мені створювати візуальні рішення, які поєднують естетику й функціональність.",
   },
 
   "about-text-four": {
-    en: "I feel comfortable working on both the global vision of a product and focusing on its smaller details.",
-    ua: "Я завжди займаюся самоосвітою, регулярно читаю професійну літературу, а також люблю наукову фантастику та фентезі.",
+    en: "I regularly learn new tools, read professional literature, and keep up with current trends in design and development.",
+    ua: "Регулярно вивчаю нові інструменти, читаю професійну літературу та стежу за сучасними тенденціями у дизайні й розробці.",
   },
 
   "about-text-five": {
-    en: "My favorite game is chess; I play every day and have studied with a coach for some time.",
-    ua: "Моя улюблена гра — шахи, я граю кожен день і займався деякий час з тренером",
+    en: "I love playing chess. It has taught me to think strategically, plan several moves ahead, and make decisions even in difficult situations.",
+    ua: "Обожнюю грати в шахи, вони навчили мене стратегічно мислити, прораховувати кілька кроків наперед і приймати рішення навіть у складних ситуаціях.",
   },
 
   "about-text-six": {
-    en: "I have experience in front-end development and JavaScript basics, although my primary focus is still on design.",
-    ua: "Маю досвід у front-end розробці та основах JavaScript, хоча моя основна орієнтація все ж таки на дизайн.",
+    en: "I'm deepening my knowledge of HTML, CSS, and JavaScript to better understand the development process and collaborate more effectively with development teams.",
+    ua: "Поглиблюю знання HTML, CSS та JavaScript, щоб краще розуміти процес розробки й ефективніше співпрацювати з командами розробників.",
   },
 };

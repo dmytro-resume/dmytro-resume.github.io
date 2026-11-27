@@ -55,7 +55,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // Оновлення тексту для "What I Do"
     const buttons = document.querySelectorAll(".btns_container button");
     const descriptionParagraph = document.querySelector(
-      ".text_descript_my_skill"
+      ".text_descript_my_skill",
     );
     if (buttons.length > 0 && descriptionParagraph) {
       buttons.forEach(function (button, index) {
